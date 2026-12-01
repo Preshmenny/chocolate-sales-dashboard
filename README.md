@@ -35,7 +35,8 @@ Where is revenue coming from, how is it trending, and which markets offer the mo
 Protect the strongest markets while investing in Asia and Europe, where growth potential is highest.
 
 ## 🖼 Dashboard
-![Dashboard](images/dashboard.png)
+![Dashboard](<img width="836" height="400" alt="Screenshot 2026-12-01 at 02 31 07" src="https://github.com/user-attachments/assets/4d41139f-30e7-4502-bfed-a5beb2631a5a" />
+)
 
 ## 🛠 Tools
 Excel (pivot tables, slicers, logical functions, charts)
